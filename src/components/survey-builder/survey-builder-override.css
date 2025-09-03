@@ -1,0 +1,117 @@
+/* File: src/styles/survey-builder-override.css - ADD THIS TO OVERRIDE GREEN COLORS */
+
+/* ✅ OVERRIDE DEFAULT SURVEYJS COLORS */
+.sv-root {
+  --primary-color: #3B82F6 !important;
+  --secondary-color: #2563EB !important;
+  --accent-color: #3B82F6 !important;
+}
+
+/* ✅ REMOVE GREEN COLORS - FORCE BLUE */
+.sv_main .sv_container .sv_page_root .sv_qstn,
+.sv_main .sv_container .sv_body .sv_page_root .sv_qstn {
+  border-color: #E5E7EB !important;
+}
+
+.sv_main .sv_nav .sv_complete_btn,
+.sv_main .sv_nav .sv_next_btn,
+.sv_main .sv_nav .sv_start_btn {
+  background-color: #3B82F6 !important;
+  border-color: #3B82F6 !important;
+}
+
+.sv_main .sv_nav .sv_complete_btn:hover,
+.sv_main .sv_nav .sv_next_btn:hover,
+.sv_main .sv_nav .sv_start_btn:hover {
+  background-color: #2563EB !important;
+}
+
+/* ✅ PROGRESS BAR - FORCE BLUE */
+.sv_main .sv_progress .sv_progress_bar {
+  background-color: #3B82F6 !important;
+}
+
+/* ✅ CHOICE ITEMS - FORCE BLUE */
+.sv_main input[type="radio"]:checked + label:before,
+.sv_main input[type="checkbox"]:checked + label:before {
+  background-color: #3B82F6 !important;
+  border-color: #3B82F6 !important;
+}
+
+/* ✅ SURVEY CREATOR SPECIFIC OVERRIDES */
+.svc-tab-designer .svc-test-tab__content,
+.svc-creator-tab {
+  background: #FAFBFC !important;
+}
+
+.svc-toolbar {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #E5E7EB !important;
+}
+
+.svc-toolbar__button {
+  color: #374151 !important;
+}
+
+.svc-toolbar__button:hover {
+  background-color: #F3F4F6 !important;
+  color: #3B82F6 !important;
+}
+
+.svc-toolbar__button--active {
+  background-color: #3B82F6 !important;
+  color: #FFFFFF !important;
+}
+
+/* ✅ PROPERTY GRID - BLUE THEME */
+.spg-root {
+  --primary-color: #3B82F6 !important;
+  --secondary-color: #F3F4F6 !important;
+}
+
+.spg-panel .spg-title {
+  color: #1F2937 !important;
+}
+
+.spg-row:hover {
+  background-color: #F8FAFC !important;
+}
+
+/* ✅ QUESTION DESIGNER */
+.svc-question__content {
+  border: 2px solid #E5E7EB !important;
+}
+
+.svc-question__content:hover {
+  border-color: #3B82F6 !important;
+}
+
+.svc-question__content--selected {
+  border-color: #3B82F6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* ✅ ADD QUESTION BUTTON */
+.svc-item-value-controls__add,
+.svc-matrix-cell__question-controls-button,
+.svc-string-editor__button {
+  background-color: #3B82F6 !important;
+  color: white !important;
+}
+
+.svc-item-value-controls__add:hover,
+.svc-matrix-cell__question-controls-button:hover,
+.svc-string-editor__button:hover {
+  background-color: #2563EB !important;
+}
+
+/* ✅ REMOVE ANY REMAINING GREEN */
+*[class*="green"],
+*[style*="green"],
+*[style*="#00ff00"],
+*[style*="#008000"],
+*[style*="rgb(0, 128, 0)"] {
+  color: #3B82F6 !important;
+  background-color: transparent !important;
+  border-color: #3B82F6 !important;
+}

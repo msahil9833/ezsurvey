@@ -1,0 +1,157 @@
+/* File: src/components/survey-builder/SurveyCreatorCustom.css - PRODUCTION GRADE */
+
+/* ✅ PRODUCTION CREATOR CONTAINER */
+.ezsurvey-creator-production {
+  --primary-color: #3B82F6 !important;
+  --secondary-color: #2563EB !important;
+  --accent-color: #3B82F6 !important;
+  --success-color: #3B82F6 !important;
+}
+
+/* ✅ FORCE OVERRIDE ALL GREEN COLORS */
+.svc-creator *[style*="#19B394"],
+.svc-creator *[style*="#00B050"],
+.svc-creator *[style*="rgb(25, 179, 148)"],
+.svc-creator *[style*="green"],
+.svc-creator .sv-string-editor .sv-string-editor__content[style*="green"] {
+  color: #3B82F6 !important;
+  background-color: transparent !important;
+  border-color: #3B82F6 !important;
+}
+
+/* ✅ THEME PANEL COLOR OVERRIDES */
+.spg-color-editor input[type="color"] {
+  border: 2px solid #E5E7EB !important;
+  border-radius: 6px !important;
+}
+
+.spg-color-editor input[type="color"][value="#19B394"] {
+  color: #3B82F6 !important;
+  background: #3B82F6 !important;
+}
+
+.spg-color-editor input[type="text"][value="#19B394"] {
+  color: #3B82F6 !important;
+  background: #F3F4F6 !important;
+}
+
+/* ✅ PROPERTY GRID ENHANCEMENTS */
+.spg-root {
+  background: white !important;
+  border-left: 1px solid #E5E7EB !important;
+}
+
+.spg-panel {
+  margin: 8px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.spg-title {
+  background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  padding: 12px 16px !important;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+.spg-row:hover {
+  background: #F8FAFC !important;
+}
+
+/* ✅ TOOLBAR ENHANCEMENTS */
+.svc-toolbar {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid #E5E7EB !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+}
+
+.ezsurvey-brand {
+  margin-left: auto !important;
+  padding: 8px 16px !important;
+}
+
+/* ✅ QUESTION DESIGNER */
+.svc-question__content {
+  border: 2px solid #E5E7EB !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease !important;
+}
+
+.svc-question__content:hover {
+  border-color: #3B82F6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+.svc-question__content--selected {
+  border-color: #3B82F6 !important;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+}
+
+/* ✅ TOOLBOX */
+.svc-toolbox {
+  background: white !important;
+  border-right: 1px solid #E5E7EB !important;
+}
+
+.svc-toolbox__item {
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+}
+
+.svc-toolbox__item:hover {
+  background: #F3F4F6 !important;
+  border-color: #3B82F6 !important;
+}
+
+.svc-toolbox__item--pressed {
+  background: #EBF4FF !important;
+  border-color: #3B82F6 !important;
+  color: #1E40AF !important;
+}
+
+/* ✅ TABS */
+.svc-tabbed-menu-item--selected {
+  background: white !important;
+  color: #3B82F6 !important;
+  border-bottom: 2px solid #3B82F6 !important;
+}
+
+/* ✅ SURVEY ELEMENTS */
+.sv_main {
+  --sjs-special-green: #3B82F6 !important;
+  --sjs-primary-backcolor: #3B82F6 !important;
+}
+
+.sv_main .sv_progress_bar {
+  background-color: #3B82F6 !important;
+}
+
+.sv_main .sv_complete_btn,
+.sv_main .sv_next_btn {
+  background-color: #3B82F6 !important;
+  border-color: #3B82F6 !important;
+}
+
+.sv_main .sv_complete_btn:hover,
+.sv_main .sv_next_btn:hover {
+  background-color: #2563EB !important;
+}
+
+/* ✅ RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .svc-creator {
+    font-size: 14px !important;
+  }
+  
+  .svc-toolbar {
+    padding: 8px !important;
+  }
+  
+  .spg-panel {
+    margin: 4px !important;
+  }
+}

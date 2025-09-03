@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  @apply bg-gray-50;
+}
+@layer base {
+  body {
+    @apply font-sans text-gray-800;
+  }
+  h1 {
+    @apply text-4xl font-bold mb-4;
+  }
+  h2 {
+    @apply text-3xl font-bold mb-3;
+  }
+  h3 {
+    @apply text-2xl font-bold mb-2;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-500 hover:bg-primary-600 text-white font-semibold py-2 px-4 rounded transition-all;
+  }
+  .btn-secondary {
+    @apply bg-white border border-primary-500 text-primary-500 hover:bg-primary-50 font-semibold py-2 px-4 rounded transition-all;
+  }
+}
+
+/* Add this CSS to make save button always visible */
+.svc-creator-tab__content {
+  padding-bottom: 80px !important;
+}
+
+.svc-toolbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  background: white !important;
+  border-bottom: 1px solid #e5e7eb !important;
+  padding: 10px !important;
+}
+
+/* Alternative: Floating save button */
+.sv-action-bar-item[title*="Save"] {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  z-index: 9999 !important;
+  background: #10B981 !important;
+  color: white !important;
+  border-radius: 8px !important;
+  padding: 12px 20px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2) !important;
+}
